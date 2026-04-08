@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Salomé ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+/* Pantallas */
+.pantalla {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+/* FOTO PANTALLA 1 */
+#pantalla1 {
+    background: url('https://i.imgur.com/RR6q59A.jpeg') no-repeat center center;
+    background-size: cover;
+}
+
+/* FOTO PANTALLA 2 */
+#pantalla2 {
+    display: none;
+    background: url('https://i.imgur.com/nlEQMG4.jpeg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* CAPA OSCURA PARA AMBAS */
+.pantalla::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 0;
+}
+
+/* CONTENIDO ENCIMA */
+.contenido {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+/* BOTÓN */
+button {
+    margin-top: 20px;
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4f81;
+    cursor: pointer;
+}
+
+/* TEXTO */
+.texto {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ANIMACIÓN */
+.fade {
+    animation: fadeIn 1.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PANTALLA 1 -->
+<div id="pantalla1" class="pantalla">
+    <div class="contenido">
+        <h1>Hola, mi amor 💙</h1>
+        <p>Tengo algo especial para ti...</p>
+        <button onclick="cambiarPantalla()">Tócame ❤️</button>
+    </div>
+</div>
+
+<!-- PANTALLA 2 -->
+<div id="pantalla2" class="pantalla fade">
+    <div class="contenido">
+
+        <h2>Para mi bb bonita 💕</h2>
+
+        <div class="texto">
+            <p>
+            Oli, mi amorcito. Feliz año y 5 meses ❤️  
+            Quería hacerte esta mini sorpresita para recordarte, en mi mundo, lo muchísimo que te amo y lo muy feliz que me haces.<br><br>
+
+            Es increíble cómo pasa el tiempo y siento que esto que tenemos juntos ya no es un simple amor adolescente, sino algo serio que se está fortaleciendo con el tiempo, y que día a día el amor que nos tenemos crece más y más.<br><br>
+
+            Sé que no soy el chico perfecto, pero cada día me levanto con la ilusión de hacerte la chica más feliz del mundo y que, cada vez que te levantes, pienses en que tienes a un chico que te ama con todo su corazón y que hace todo por ti.<br><br>
+
+            Puedo estar cansadito, sin dormir, sin comer, sin fuerzas, pero jamás dudes que, esté como esté, siempre voy a estar para ti cuando me necesites: para apoyarte, para animarte y para recordarte lo increíble que eres.<br><br>
+
+            Día a día hago mis cosas y, a pesar de todo, siempre me levanto con la motivación de hacerte sentir orgullosa de mí y que en tu mente digas que tienes a un chico comprometido con sus cosas y que jamás se rinde.<br><br>
+
+            Amo pasar tiempo contigo, amo nuestras salidas, amo besarte, amo abrazarte y siempre cuento los días para poder vernos y estar juntos. Y aunque el tiempo siempre se pasa volando, soy la persona más feliz cuando estoy a tu lado.<br><br>
+
+            Sé que estás en una etapa difícil donde toda tu concentración tiene que estar en tus estudios, pero aun así te das tiempo para mí: para hacer llamadita, para salir, para hablar o simplemente para pasar tiempito juntos, y de verdad valoro muchísimo eso.<br><br>
+
+            Sé que a ambos nos gustaría vernos más seguido, pero es un sacrificio que estamos haciendo. Te prometo que lo vas a lograr y, cuando lo logres, haremos muchísimas cosas juntos y pasaremos tiempo por todas esas veces que nos extrañamos mucho.<br><br>
+
+            Por mi parte, me llena mucho el sentimiento de nostalgia y, aunque parezca un niñito, siempre que veo nuestras fotitos me pongo a llorar de lo mucho que te extraño. Ya quiero verte, estar a tu lado y por fin abrazarte.<br><br>
+
+            Espero que te haya gustado mi sorpresita 💙  
+            Te amo mucho, mi princesita hermosa, y te extraño como no tienes idea.<br><br>
+
+            De tu niño bonito ❤️
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function cambiarPantalla() {
+    document.getElementById("pantalla1").style.display = "none";
+    document.getElementById("pantalla2").style.display = "flex";
+}
+</script>
+
+</body>
+</html>
